@@ -1,0 +1,33 @@
+.section {
+  padding-block: var(--space-8);
+}
+.head {
+  max-width: 46rem;
+  margin-bottom: var(--space-6);
+}
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--c-link);
+  margin: 0 0 var(--space-3);
+}
+.eyebrow::before {
+  content: '';
+  width: 2rem;
+  height: 1px;
+  background: var(--c-aqua);
+}
+.title {
+  margin-bottom: var(--space-3);
+}
+.lead {
+  color: var(--c-muted);
+  font-size: var(--text-l);
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .section {
+    padding-block: var(--space-7);
+  }
+}

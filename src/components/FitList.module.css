@@ -1,0 +1,36 @@
+.title {
+  margin-bottom: var(--space-3);
+}
+.list {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list li {
+  position: relative;
+  padding-left: 1.75rem;
+}
+.list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.35em;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 3px;
+}
+.yes::before {
+  border: 2px solid var(--c-aqua);
+  background: radial-gradient(circle, var(--c-aqua) 35%, transparent 40%);
+}
+.no {
+  color: var(--c-muted);
+}
+.no::before {
+  border: 2px solid var(--c-structure);
+  background:
+    linear-gradient(45deg, transparent 44%, var(--c-muted) 45% 55%, transparent 56%),
+    linear-gradient(-45deg, transparent 44%, var(--c-muted) 45% 55%, transparent 56%);
+}

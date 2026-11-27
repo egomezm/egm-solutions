@@ -1,0 +1,50 @@
+.logo {
+  display: block;
+  flex: none;
+}
+.animate .arc {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 1.4s var(--ease) forwards;
+}
+.animate .dash {
+  opacity: 0;
+  transform-origin: 283.5px 283.5px;
+  animation: sweep 1.2s var(--ease) forwards;
+}
+.animate .ring {
+  opacity: 0;
+  animation: fade 1s ease 0.5s forwards;
+}
+.a1 {
+  animation-delay: 0.1s !important;
+}
+.a2 {
+  animation-delay: 0.6s !important;
+}
+.a3 {
+  animation-delay: 1s !important;
+}
+.a4 {
+  animation-delay: 0.8s !important;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sweep {
+  from {
+    opacity: 0;
+    transform: rotate(-35deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes fade {
+  to {
+    opacity: 1;
+  }
+}

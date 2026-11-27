@@ -1,0 +1,43 @@
+.list {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 var(--space-6);
+  list-style: none;
+}
+.list::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background: linear-gradient(var(--c-aqua), var(--c-structure));
+}
+.item {
+  position: relative;
+  padding-bottom: var(--space-6);
+}
+.item:last-child {
+  padding-bottom: 0;
+}
+.node {
+  position: absolute;
+  left: calc(-1 * var(--space-6));
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--c-aqua);
+  border-radius: 50%;
+  background: var(--c-bg);
+}
+.active .node {
+  border-color: var(--c-accent);
+  box-shadow: var(--c-accent-glow);
+}
+.title {
+  margin: var(--space-1) 0 var(--space-2);
+}
+.body {
+  margin: 0;
+  color: var(--c-muted);
+}

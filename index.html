@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EGM Solutions — Eduardo Gomez | Software engineering &amp; business analytics</title>
+    <meta
+      name="description"
+      content="Two decades turning complexity into systems that work. Software engineering, business analytics and AI workflow design by Eduardo Gomez, founder of EGM Solutions."
+    />
+    <meta name="theme-color" content="#0b0f12" />
+    <link rel="icon" type="image/png" href="/egm-logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="EGM Solutions" />
+    <meta property="og:title" content="EGM Solutions — Executive vision, engineered." />
+    <meta
+      property="og:description"
+      content="Software engineering, business analytics and AI workflow design by Eduardo Gomez."
+    />
+    <!-- Replace the domain below with the production custom domain (see README). -->
+    <meta property="og:url" content="https://egmsolutions.example/" />
+    <meta property="og:image" content="https://egmsolutions.example/egm-logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <script>
+      // Set theme/lang before first paint to avoid a flash. Mirrors the providers' logic.
+      (function () {
+        try {
+          var t = localStorage.getItem('egm.theme');
+          if (t !== 'light' && t !== 'dark') {
+            t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+          var l = localStorage.getItem('egm.lang');
+          if (l !== 'en' && l !== 'es') {
+            l = (navigator.language || 'en').slice(0, 2) === 'es' ? 'es' : 'en';
+          }
+          document.documentElement.lang = l;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This site needs JavaScript to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

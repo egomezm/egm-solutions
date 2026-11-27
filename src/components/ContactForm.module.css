@@ -1,0 +1,76 @@
+.title {
+  margin-bottom: var(--space-4);
+}
+.form {
+  display: grid;
+  gap: var(--space-4);
+}
+.field {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+}
+.field label {
+  font: 500 var(--text-xs) / 1.4 var(--font-mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-muted);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--c-border-strong);
+  border-radius: var(--radius-s);
+  background: color-mix(in srgb, var(--c-bg) 70%, transparent);
+  color: var(--c-text);
+  font: inherit;
+}
+.field textarea {
+  resize: vertical;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 3px solid var(--c-aqua);
+  outline-offset: 1px;
+}
+.field [aria-invalid='true'] {
+  border-color: var(--c-error);
+}
+.error {
+  color: var(--c-error);
+  font-size: var(--text-s);
+}
+.trap {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.submit {
+  display: flex;
+}
+.msg {
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-s);
+}
+.ok {
+  color: var(--c-ok);
+}
+.bad {
+  color: var(--c-error);
+}
+@media (min-width: 40rem) {
+  .form {
+    grid-template-columns: 1fr 1fr;
+  }
+  .wide {
+    grid-column: 1 / -1;
+  }
+}

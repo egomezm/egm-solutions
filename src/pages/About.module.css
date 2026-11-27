@@ -1,0 +1,29 @@
+.layout {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+.figure {
+  margin: 0;
+}
+.headshot {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  margin-bottom: var(--space-3);
+  border: 1px dashed var(--c-border-strong);
+  border-radius: var(--radius-s);
+  background:
+    repeating-linear-gradient(45deg, transparent 0 10px, var(--c-grid) 10px 11px), var(--c-bg-2);
+  font: 700 4rem/1 var(--font-display);
+  color: var(--c-aqua);
+}
+.prose {
+  font-size: var(--text-l);
+  max-width: 42rem;
+}
+@media (min-width: 52rem) {
+  .layout {
+    grid-template-columns: 18rem 1fr;
+  }
+}

@@ -1,0 +1,21 @@
+.card {
+  display: block;
+  margin: 0;
+  padding: var(--space-5);
+  list-style: none;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-m);
+  background: var(--c-surface);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition:
+    transform 0.3s var(--ease),
+    border-color 0.3s var(--ease),
+    box-shadow 0.3s var(--ease);
+}
+.interactive:hover,
+.interactive:focus-within {
+  transform: translateY(-4px);
+  border-color: var(--c-border-strong);
+  box-shadow: var(--c-glow);
+}

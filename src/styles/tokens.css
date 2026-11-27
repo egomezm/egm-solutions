@@ -1,0 +1,84 @@
+/* Design tokens. Palette derives from the EGM logo: green, aqua, cool grays; orange is reserved
+   for intentional emphasis only (primary CTA, key metric, active state, one highlight per section). */
+:root {
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  --logo-green: #00a04a;
+  --logo-orange: #f26522;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+
+  --radius-s: 6px;
+  --radius-m: 12px;
+  --radius-l: 18px;
+
+  --text-xs: 0.75rem;
+  --text-s: 0.875rem;
+  --text-m: 1rem;
+  --text-l: 1.25rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1.5vw, 2.25rem);
+  --text-2xl: clamp(2rem, 1.3rem + 3.2vw, 3.75rem);
+
+  --container: 72rem;
+  --nav-h: 4rem;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.5s;
+}
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --c-bg: #0b0f12;
+  --c-bg-2: #10161b;
+  --c-surface: rgb(20 29 35 / 0.62);
+  --c-surface-solid: #131b21;
+  --c-border: rgb(95 220 195 / 0.18);
+  --c-border-strong: rgb(95 220 195 / 0.45);
+  --c-structure: #2a353d;
+  --c-text: #e8f0f2;
+  --c-muted: #9aa9b3;
+  --c-primary: #00a04a;
+  --c-aqua: #3fe0c5;
+  --c-link: #4fe6c9;
+  --c-accent: #f26522;
+  --c-accent-text: #ff8650;
+  --c-on-accent: #0b0f12;
+  --c-grid: rgb(63 224 197 / 0.055);
+  --c-glow: 0 0 24px rgb(63 224 197 / 0.14);
+  --c-accent-glow: 0 0 28px rgb(242 101 34 / 0.35);
+  --c-ok: #4fe6a1;
+  --c-error: #ff8a80;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --c-bg: #f3f7f8;
+  --c-bg-2: #e9f0f2;
+  --c-surface: rgb(255 255 255 / 0.72);
+  --c-surface-solid: #ffffff;
+  --c-border: rgb(0 110 90 / 0.22);
+  --c-border-strong: rgb(0 110 90 / 0.5);
+  --c-structure: #c3ced4;
+  --c-text: #0f1a20;
+  --c-muted: #455660;
+  --c-primary: #00a04a;
+  --c-aqua: #14b8a0;
+  --c-link: #066b5c;
+  --c-accent: #f26522;
+  --c-accent-text: #b13a06;
+  --c-on-accent: #0b0f12;
+  --c-grid: rgb(0 110 90 / 0.07);
+  --c-glow: 0 6px 28px rgb(0 110 90 / 0.1);
+  --c-accent-glow: 0 6px 26px rgb(242 101 34 / 0.3);
+  --c-ok: #04703a;
+  --c-error: #b3261e;
+}

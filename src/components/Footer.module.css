@@ -1,0 +1,41 @@
+.footer {
+  margin-top: var(--space-8);
+  padding-block: var(--space-6);
+  border-top: 1px solid var(--c-border);
+  color: var(--c-muted);
+  font-size: var(--text-s);
+}
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+.name {
+  margin: 0;
+  color: var(--c-text);
+  font: 700 var(--text-m) / 1.2 var(--font-display);
+}
+.tag,
+.meta p {
+  margin: 0;
+}
+.meta {
+  display: grid;
+  gap: var(--space-1);
+  text-align: right;
+}
+.version {
+  opacity: 0.8;
+}
+@media (max-width: 40rem) {
+  .meta {
+    text-align: left;
+  }
+}
