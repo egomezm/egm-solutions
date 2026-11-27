@@ -5,6 +5,7 @@ import { Reveal } from '../components/Reveal';
 import { Section } from '../components/Section';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useI18n } from '../hooks/useI18n';
+import headshot from '../assets/eduardo-gomez.jpg';
 import styles from './About.module.css';
 
 export default function About() {
@@ -22,9 +23,14 @@ export default function About() {
         <div className={styles.layout}>
           <Reveal>
             <HudPanel as="figure" title="EG.01" highlight className={styles.figure}>
-              <div className={styles.headshot} role="img" aria-label={t.about.headshot}>
-                <span aria-hidden="true">EG</span>
-              </div>
+              <img
+                className={styles.headshot}
+                src={headshot}
+                alt={t.about.headshotAlt}
+                width={640}
+                height={800}
+                loading="lazy"
+              />
               <figcaption className="mono-label">{t.about.headshot}</figcaption>
             </HudPanel>
           </Reveal>

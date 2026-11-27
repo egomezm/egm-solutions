@@ -392,7 +392,8 @@ export const en = {
   about: {
     pageTitle: 'About',
     pageLead: 'Software engineer, business analytics leader, founder.',
-    headshot: '[Headshot placeholder]',
+    headshot: 'Eduardo Gomez',
+    headshotAlt: 'Portrait of Eduardo Gomez seated by a window overlooking the city at dusk',
     paragraphs: [
       'I have spent twenty years turning complicated problems into systems people can actually use. For fifteen of those years I built enterprise software at a global company; for eighteen I have also run EGM Solutions, taking on contract work and services.',
       'My strength is the bridge: translating executive intent into clear requirements, and engineering reality back into decisions leaders can act on.',

@@ -400,7 +400,9 @@ export const es: Dictionary = {
   about: {
     pageTitle: 'Acerca de',
     pageLead: 'Ingeniero de software, líder de analítica de negocio, fundador.',
-    headshot: '[Marcador de fotografía]',
+    headshot: 'Eduardo Gomez',
+    headshotAlt:
+      'Retrato de Eduardo Gomez sentado junto a una ventana con vista a la ciudad al atardecer',
     paragraphs: [
       'Llevo veinte años convirtiendo problemas complicados en sistemas que la gente realmente puede usar. Durante quince de ellos construí software empresarial en una compañía global; durante dieciocho también he dirigido EGM Solutions, con trabajo por contrato y servicios.',
       'Mi fortaleza es el puente: traducir la intención ejecutiva en requisitos claros, y la realidad de la ingeniería en decisiones que los líderes pueden tomar.',
