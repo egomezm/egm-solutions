@@ -27,6 +27,23 @@
   background: color-mix(in srgb, var(--c-bg) 70%, transparent);
   color: var(--c-text);
   font: inherit;
+  /* 16px minimum stops iOS Safari zooming the page on focus */
+  font-size: max(1rem, 16px);
+}
+.field select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 2.5rem;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--c-aqua) 50%),
+    linear-gradient(135deg, var(--c-aqua) 50%, transparent 50%);
+  background-position:
+    calc(100% - 1.25rem) 50%,
+    calc(100% - 0.85rem) 50%;
+  background-size:
+    0.4rem 0.4rem,
+    0.4rem 0.4rem;
+  background-repeat: no-repeat;
 }
 .field textarea {
   resize: vertical;

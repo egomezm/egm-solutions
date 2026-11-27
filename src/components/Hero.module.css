@@ -3,6 +3,7 @@
   overflow: hidden;
   padding-block: var(--space-7) var(--space-8);
   min-height: calc(100vh - var(--nav-h));
+  min-height: calc(100svh - var(--nav-h));
   display: grid;
   align-items: center;
 }
