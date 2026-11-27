@@ -27,8 +27,8 @@ export default function About() {
                 className={styles.headshot}
                 src={headshot}
                 alt={t.about.headshotAlt}
-                width={640}
-                height={800}
+                width={1000}
+                height={730}
                 loading="lazy"
               />
               <figcaption className="mono-label">{t.about.headshot}</figcaption>

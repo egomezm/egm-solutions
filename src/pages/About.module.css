@@ -10,8 +10,8 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  aspect-ratio: 1000 / 730;
+  object-fit: contain;
   margin-bottom: var(--space-3);
   border: 1px solid var(--c-border-strong);
   border-radius: var(--radius-s);
@@ -22,6 +22,6 @@
 }
 @media (min-width: 52rem) {
   .layout {
-    grid-template-columns: 18rem 1fr;
+    grid-template-columns: minmax(20rem, 26rem) 1fr;
   }
 }
