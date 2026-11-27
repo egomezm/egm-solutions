@@ -1,0 +1,270 @@
+{
+  "en": {
+    "pageTitle": "Portfolio",
+    "pageLead": "Selected engagements, described by outcome. Client and employer names are withheld except where public.",
+    "sections": {
+      "challenge": "Challenge",
+      "approach": "Approach",
+      "solution": "Solution",
+      "result": "Result"
+    },
+    "metricsLabel": "Key metrics",
+    "notFound": "Case study not found.",
+    "items": [
+      {
+        "id": "internal-apps",
+        "tag": "Enterprise · Internal apps",
+        "title": "Enterprise internal-app portfolio",
+        "summary": "20+ custom apps covering quality, efficiency, delivery, tracking, logistics, outlet and recognition tools.",
+        "challenge": "Teams across a global organization relied on manual processes and disconnected tools, which drove rework, delays and rising operating cost.",
+        "approach": "Mapped each workflow end to end, prioritized by workload and cost, and built small, composable apps that shared patterns and data.",
+        "solution": "More than 20 custom applications: quality, efficiency and delivery metrics, trends analytics, tracking, logistics, outlet and recognition tools.",
+        "result": "Continuously reduced team workload and operating cost while improving consistency and visibility.",
+        "metrics": [
+          {
+            "label": "Workload reduced",
+            "value": "[X%]"
+          },
+          {
+            "label": "Cost saved",
+            "value": "[$ saved]"
+          },
+          {
+            "label": "Active users",
+            "value": "[N users]"
+          }
+        ]
+      },
+      {
+        "id": "exec-metrics",
+        "tag": "Executive · Analytics",
+        "title": "Executive quality, efficiency & delivery metrics platform",
+        "summary": "One trusted view of quality, efficiency and delivery for senior leadership.",
+        "challenge": "Leaders were reviewing conflicting numbers from different sources, which slowed decisions and hid emerging problems.",
+        "approach": "Agreed a small set of definitions with executives, then automated data collection and reporting end to end.",
+        "solution": "A metrics platform with trend views, drill-downs and consistent definitions, designed for fast executive review.",
+        "result": "Faster, evidence-based decisions and earlier detection of quality and delivery issues.",
+        "metrics": [
+          {
+            "label": "Reporting time saved",
+            "value": "[X%]"
+          },
+          {
+            "label": "Metrics unified",
+            "value": "[N metrics]"
+          },
+          {
+            "label": "Decision cycle",
+            "value": "[X days faster]"
+          }
+        ]
+      },
+      {
+        "id": "logistics",
+        "tag": "Operations · Logistics",
+        "title": "Logistics & tracking suite",
+        "summary": "Shipment and order tracking that gives operations real-time clarity.",
+        "challenge": "Operations lacked a single view of orders and shipments, so exceptions were found late and handled by hand.",
+        "approach": "Modelled the order lifecycle, identified the exception points, and automated detection and hand-offs.",
+        "solution": "A tracking suite with status visibility, alerts and reporting integrated with existing systems.",
+        "result": "Fewer late surprises and less manual follow-up for operations teams.",
+        "metrics": [
+          {
+            "label": "Exceptions caught earlier",
+            "value": "[X%]"
+          },
+          {
+            "label": "Manual follow-ups removed",
+            "value": "[N / week]"
+          },
+          {
+            "label": "On-time delivery",
+            "value": "[X pts]"
+          }
+        ]
+      },
+      {
+        "id": "consumer-brand",
+        "tag": "Web · National brand",
+        "title": "Webmaster for a national consumer brand",
+        "summary": "Long-running ownership of Blendtec.com: content, performance and reliability.",
+        "challenge": "A high-traffic consumer site needed dependable day-to-day stewardship and steady improvement.",
+        "approach": "Treated the site as a product: monitored, prioritized and shipped small improvements continuously.",
+        "solution": "Ongoing webmaster services for Blendtec.com covering updates, troubleshooting and front-end work.",
+        "result": "A stable, current site that supports marketing and sales without drama.",
+        "metrics": [
+          {
+            "label": "Uptime",
+            "value": "[X%]"
+          },
+          {
+            "label": "Page speed gain",
+            "value": "[X%]"
+          },
+          {
+            "label": "Years supported",
+            "value": "[N years]"
+          }
+        ]
+      },
+      {
+        "id": "small-business",
+        "tag": "Web · Small business",
+        "title": "Small-business websites",
+        "summary": "Custom, fast websites that explain what a small business does and make it easy to get in touch.",
+        "challenge": "Small businesses needed a credible web presence without template look-alikes or bloated platforms.",
+        "approach": "Started from the owner’s goals and customers, then designed only what was needed.",
+        "solution": "Hand-built, responsive, accessible sites with clear calls to action and simple maintenance.",
+        "result": "Professional presence that generates inquiries and is easy to keep current.",
+        "metrics": [
+          {
+            "label": "Inquiries",
+            "value": "[X% increase]"
+          },
+          {
+            "label": "Sites launched",
+            "value": "[N sites]"
+          },
+          {
+            "label": "Load time",
+            "value": "[X s]"
+          }
+        ]
+      }
+    ]
+  },
+  "es": {
+    "pageTitle": "Portafolio",
+    "pageLead": "Proyectos seleccionados, descritos por resultado. Los nombres de clientes y empleadores se omiten salvo cuando son públicos.",
+    "sections": {
+      "challenge": "Desafío",
+      "approach": "Enfoque",
+      "solution": "Solución",
+      "result": "Resultado"
+    },
+    "metricsLabel": "Métricas clave",
+    "notFound": "Caso de estudio no encontrado.",
+    "items": [
+      {
+        "id": "internal-apps",
+        "tag": "Empresa · Apps internas",
+        "title": "Portafolio de aplicaciones internas empresariales",
+        "summary": "Más de 20 aplicaciones a la medida de calidad, eficiencia, entregas, seguimiento, logística, outlet y reconocimiento.",
+        "challenge": "Los equipos de una organización global dependían de procesos manuales y herramientas desconectadas, lo que generaba retrabajo, retrasos y costos crecientes.",
+        "approach": "Mapeé cada flujo de principio a fin, prioricé por carga de trabajo y costo, y construí aplicaciones pequeñas y componibles que compartían patrones y datos.",
+        "solution": "Más de 20 aplicaciones a la medida: métricas de calidad, eficiencia y entrega, analítica de tendencias, seguimiento, logística, outlet y herramientas de reconocimiento.",
+        "result": "Redujo de forma continua la carga de trabajo y el costo operativo, mejorando la consistencia y la visibilidad.",
+        "metrics": [
+          {
+            "label": "Carga de trabajo reducida",
+            "value": "[X%]"
+          },
+          {
+            "label": "Costo ahorrado",
+            "value": "[$ ahorrados]"
+          },
+          {
+            "label": "Usuarios activos",
+            "value": "[N usuarios]"
+          }
+        ]
+      },
+      {
+        "id": "exec-metrics",
+        "tag": "Ejecutivo · Analítica",
+        "title": "Plataforma ejecutiva de métricas de calidad, eficiencia y entrega",
+        "summary": "Una vista confiable de calidad, eficiencia y entrega para la alta dirección.",
+        "challenge": "Los líderes revisaban cifras contradictorias de distintas fuentes, lo que frenaba las decisiones y ocultaba problemas emergentes.",
+        "approach": "Acordé un conjunto reducido de definiciones con los ejecutivos y luego automaticé la recopilación de datos y los reportes de extremo a extremo.",
+        "solution": "Una plataforma de métricas con vistas de tendencia, detalle y definiciones consistentes, pensada para revisión ejecutiva rápida.",
+        "result": "Decisiones más rápidas y basadas en evidencia, y detección temprana de problemas de calidad y entrega.",
+        "metrics": [
+          {
+            "label": "Tiempo de reportes ahorrado",
+            "value": "[X%]"
+          },
+          {
+            "label": "Métricas unificadas",
+            "value": "[N métricas]"
+          },
+          {
+            "label": "Ciclo de decisión",
+            "value": "[X días más rápido]"
+          }
+        ]
+      },
+      {
+        "id": "logistics",
+        "tag": "Operaciones · Logística",
+        "title": "Suite de logística y seguimiento",
+        "summary": "Seguimiento de envíos y pedidos que da a operaciones claridad en tiempo real.",
+        "challenge": "Operaciones carecía de una vista única de pedidos y envíos, por lo que las excepciones se detectaban tarde y se atendían a mano.",
+        "approach": "Modelé el ciclo de vida del pedido, identifiqué los puntos de excepción y automaticé la detección y los traspasos.",
+        "solution": "Una suite de seguimiento con visibilidad de estados, alertas y reportes integrada con los sistemas existentes.",
+        "result": "Menos sorpresas tardías y menos seguimiento manual para los equipos de operaciones.",
+        "metrics": [
+          {
+            "label": "Excepciones detectadas antes",
+            "value": "[X%]"
+          },
+          {
+            "label": "Seguimientos manuales eliminados",
+            "value": "[N / semana]"
+          },
+          {
+            "label": "Entregas a tiempo",
+            "value": "[X pts]"
+          }
+        ]
+      },
+      {
+        "id": "consumer-brand",
+        "tag": "Web · Marca nacional",
+        "title": "Webmaster de una marca nacional de consumo",
+        "summary": "Responsabilidad continua de Blendtec.com: contenido, rendimiento y confiabilidad.",
+        "challenge": "Un sitio de consumo con mucho tráfico necesitaba una gestión diaria confiable y mejora constante.",
+        "approach": "Traté el sitio como un producto: lo monitoreé, prioricé y entregué mejoras pequeñas de forma continua.",
+        "solution": "Servicios continuos de webmaster para Blendtec.com: actualizaciones, resolución de problemas y desarrollo front-end.",
+        "result": "Un sitio estable y actualizado que respalda marketing y ventas sin sobresaltos.",
+        "metrics": [
+          {
+            "label": "Disponibilidad",
+            "value": "[X%]"
+          },
+          {
+            "label": "Mejora de velocidad",
+            "value": "[X%]"
+          },
+          {
+            "label": "Años de soporte",
+            "value": "[N años]"
+          }
+        ]
+      },
+      {
+        "id": "small-business",
+        "tag": "Web · Pequeña empresa",
+        "title": "Sitios web para pequeñas empresas",
+        "summary": "Sitios a la medida, rápidos, que explican lo que hace una pequeña empresa y facilitan el contacto.",
+        "challenge": "Las pequeñas empresas necesitaban una presencia web creíble sin plantillas idénticas ni plataformas pesadas.",
+        "approach": "Partí de los objetivos del dueño y de sus clientes, y diseñé solo lo necesario.",
+        "solution": "Sitios hechos a mano, responsivos y accesibles, con llamadas a la acción claras y mantenimiento sencillo.",
+        "result": "Presencia profesional que genera consultas y es fácil de mantener actualizada.",
+        "metrics": [
+          {
+            "label": "Consultas",
+            "value": "[X% de aumento]"
+          },
+          {
+            "label": "Sitios lanzados",
+            "value": "[N sitios]"
+          },
+          {
+            "label": "Tiempo de carga",
+            "value": "[X s]"
+          }
+        ]
+      }
+    ]
+  }
+}

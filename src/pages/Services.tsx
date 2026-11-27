@@ -1,26 +1,39 @@
 import { BookingCard } from '../components/BookingCard';
+import { ContentState } from '../components/ContentState';
 import { EngagementTable } from '../components/EngagementTable';
 import { FitList } from '../components/FitList';
 import { Reveal } from '../components/Reveal';
 import { Section } from '../components/Section';
 import { ServiceCard } from '../components/ServiceCard';
+import { useContent } from '../hooks/useContent';
 import { useDocumentTitle } from '../hooks/useDocumentTitle';
 import { useI18n } from '../hooks/useI18n';
 
 export default function Services() {
   const { t } = useI18n();
-  useDocumentTitle(t.services.pageTitle);
+  const { data, loading, error } = useContent('egm-services.json');
+  useDocumentTitle(data?.pageTitle ?? t.nav.services);
+  if (!data) {
+    return (
+      <Section id="services" level={1} eyebrow={t.nav.services} title={t.nav.services}>
+        <ContentState
+          status={error ? 'error' : 'loading'}
+          message={loading ? t.common.loading : t.common.loadError}
+        />
+      </Section>
+    );
+  }
   return (
     <>
       <Section
         id="services"
         level={1}
         eyebrow={t.nav.services}
-        title={t.services.pageTitle}
-        lead={t.services.pageLead}
+        title={data.pageTitle}
+        lead={data.pageLead}
       >
         <ul className="grid">
-          {t.services.items.map((s, i) => (
+          {data.items.map((s, i) => (
             <Reveal as="li" key={s.id} delay={(i % 3) * 80}>
               <ServiceCard
                 index={String(i + 1).padStart(2, '0')}
@@ -32,12 +45,12 @@ export default function Services() {
           ))}
         </ul>
       </Section>
-      <Section id="engagement" title={t.engagement.title} lead={t.engagement.lead}>
+      <Section id="engagement" title={data.engagement.title} lead={data.engagement.lead}>
         <Reveal>
           <EngagementTable
-            caption={t.engagement.caption}
-            columns={t.engagement.columns}
-            rows={t.engagement.rows}
+            caption={data.engagement.caption}
+            columns={data.engagement.columns}
+            rows={data.engagement.rows}
           />
         </Reveal>
       </Section>
@@ -51,17 +64,17 @@ export default function Services() {
           <Reveal>
             <FitList
               tone="match"
-              title={t.fit.bestTitle}
-              status={t.fit.bestStatus}
-              items={t.fit.best}
+              title={data.fit.bestTitle}
+              status={data.fit.bestStatus}
+              items={data.fit.best}
             />
           </Reveal>
           <Reveal delay={100}>
             <FitList
               tone="nomatch"
-              title={t.fit.notTitle}
-              status={t.fit.notStatus}
-              items={t.fit.not}
+              title={data.fit.notTitle}
+              status={data.fit.notStatus}
+              items={data.fit.not}
             />
           </Reveal>
         </div>

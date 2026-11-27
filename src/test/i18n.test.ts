@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { dictionaries, format } from '../i18n';
 
 function shape(v: unknown): unknown {
@@ -14,9 +15,10 @@ describe('i18n', () => {
   });
 
   it('keeps case-study and skill ids aligned across languages', () => {
-    expect(dictionaries.es.portfolio.items.map((s) => s.id)).toEqual(
-      dictionaries.en.portfolio.items.map((s) => s.id),
-    );
+    for (const file of ['egm-portfolio.json', 'egm-services.json']) {
+      const json = JSON.parse(readFileSync(`public/data/${file}`, 'utf8'));
+      expect(shape(json.es)).toEqual(shape(json.en));
+    }
     expect(Object.keys(dictionaries.es.credentials.skills)).toEqual(
       Object.keys(dictionaries.en.credentials.skills),
     );

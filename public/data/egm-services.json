@@ -1,0 +1,240 @@
+{
+  "en": {
+    "pageTitle": "Services",
+    "pageLead": "Five practice areas, one thread: complex problems turned into simple, maintainable systems.",
+    "items": [
+      {
+        "id": "analytics",
+        "title": "Business Analytics & Custom Dashboards",
+        "desc": "Turn scattered data into decisions: SQL, reporting and dashboards designed around the questions leadership actually asks.",
+        "points": [
+          "KPI definition and metric design",
+          "SQL data modelling and reporting",
+          "Executive dashboards"
+        ]
+      },
+      {
+        "id": "apps",
+        "title": "Custom Internal Apps & Workflow Automation",
+        "desc": "Purpose-built tools that replace spreadsheets and manual hand-offs, so teams spend time on work that matters.",
+        "points": [
+          "Process mapping and simplification",
+          "Tracking and approval workflows",
+          "Integration with existing systems"
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "Systems Architecture & Troubleshooting",
+        "desc": "Clear architecture for new builds and calm, methodical diagnosis for systems that misbehave.",
+        "points": [
+          "Architecture reviews",
+          "Root-cause analysis",
+          "Simplification roadmaps"
+        ]
+      },
+      {
+        "id": "web",
+        "title": "Web / UI Development",
+        "desc": "Fast, accessible, maintainable front-ends in JavaScript, HTML and CSS — built for real users, not templates.",
+        "points": [
+          "Accessible, responsive UI",
+          "Design-system thinking",
+          "Performance-minded builds"
+        ]
+      },
+      {
+        "id": "ai",
+        "title": "AI Workflow & Prompt Design",
+        "desc": "Master-prompt and workflow design that makes AI tools dependable inside your actual business processes.",
+        "points": [
+          "Master-prompt design",
+          "Human-in-the-loop workflows",
+          "Evaluation and guardrails"
+        ]
+      }
+    ],
+    "engagement": {
+      "title": "Engagement models",
+      "lead": "Choose the shape that fits your situation. Pricing is confirmed after a short conversation.",
+      "caption": "Engagement models compared",
+      "columns": {
+        "model": "Model",
+        "bestFor": "Best for",
+        "deliverables": "Deliverables",
+        "timeline": "Timeline",
+        "startingAt": "Starting at"
+      },
+      "rows": [
+        {
+          "id": "project",
+          "name": "Project",
+          "bestFor": "A defined problem with a clear outcome",
+          "deliverables": "Scoped build, documentation, handover",
+          "timeline": "[N weeks]",
+          "from": "[$ starting at]"
+        },
+        {
+          "id": "retainer",
+          "name": "Retainer",
+          "bestFor": "Ongoing improvement and on-call engineering",
+          "deliverables": "Reserved monthly capacity, prioritized backlog",
+          "timeline": "Monthly, [N-month minimum]",
+          "from": "[$ / month]"
+        },
+        {
+          "id": "advisory",
+          "name": "Advisory",
+          "bestFor": "Leaders who need a senior technical sounding board",
+          "deliverables": "Strategy sessions, architecture and vendor reviews",
+          "timeline": "Recurring sessions",
+          "from": "[$ / session]"
+        },
+        {
+          "id": "discovery",
+          "name": "Discovery Sprint",
+          "bestFor": "Unclear scope that needs a plan before budget is committed",
+          "deliverables": "Findings, roadmap, estimate, prototype",
+          "timeline": "[N weeks]",
+          "from": "[$ starting at]"
+        }
+      ]
+    },
+    "fit": {
+      "bestTitle": "Best fit",
+      "bestStatus": "MATCH",
+      "best": [
+        "A defined business pain you want solved",
+        "Committed budget",
+        "Decision-making authority in the conversation",
+        "Interest in a long-term partnership"
+      ],
+      "notTitle": "Not a fit",
+      "notStatus": "NO MATCH",
+      "not": [
+        "Lowest-bid shopping",
+        "Undefined scope with no budget",
+        "Template-only websites"
+      ]
+    }
+  },
+  "es": {
+    "pageTitle": "Servicios",
+    "pageLead": "Cinco áreas de práctica, un mismo hilo: problemas complejos convertidos en sistemas simples y mantenibles.",
+    "items": [
+      {
+        "id": "analytics",
+        "title": "Analítica de negocio y paneles a la medida",
+        "desc": "Convierte datos dispersos en decisiones: SQL, reportes y paneles diseñados en torno a las preguntas que la dirección realmente hace.",
+        "points": [
+          "Definición de KPI y diseño de métricas",
+          "Modelado SQL y reportes",
+          "Paneles ejecutivos"
+        ]
+      },
+      {
+        "id": "apps",
+        "title": "Aplicaciones internas y automatización de flujos",
+        "desc": "Herramientas hechas a la medida que reemplazan hojas de cálculo y traspasos manuales, para que los equipos se enfoquen en lo importante.",
+        "points": [
+          "Mapeo y simplificación de procesos",
+          "Flujos de seguimiento y aprobación",
+          "Integración con sistemas existentes"
+        ]
+      },
+      {
+        "id": "architecture",
+        "title": "Arquitectura de sistemas y resolución de problemas",
+        "desc": "Arquitectura clara para nuevos desarrollos y diagnóstico metódico y sereno para sistemas que fallan.",
+        "points": [
+          "Revisiones de arquitectura",
+          "Análisis de causa raíz",
+          "Hojas de ruta de simplificación"
+        ]
+      },
+      {
+        "id": "web",
+        "title": "Desarrollo web / UI",
+        "desc": "Interfaces rápidas, accesibles y mantenibles en JavaScript, HTML y CSS — hechas para usuarios reales, no plantillas.",
+        "points": [
+          "UI accesible y responsiva",
+          "Mentalidad de sistema de diseño",
+          "Desarrollo orientado al rendimiento"
+        ]
+      },
+      {
+        "id": "ai",
+        "title": "Flujos de trabajo con IA y diseño de prompts",
+        "desc": "Diseño de prompts maestros y flujos que hacen confiables las herramientas de IA dentro de tus procesos de negocio reales.",
+        "points": [
+          "Diseño de prompts maestros",
+          "Flujos con humano en el circuito",
+          "Evaluación y salvaguardas"
+        ]
+      }
+    ],
+    "engagement": {
+      "title": "Modelos de colaboración",
+      "lead": "Elige la forma que se ajuste a tu situación. El precio se confirma tras una breve conversación.",
+      "caption": "Comparación de modelos de colaboración",
+      "columns": {
+        "model": "Modelo",
+        "bestFor": "Ideal para",
+        "deliverables": "Entregables",
+        "timeline": "Plazo",
+        "startingAt": "Desde"
+      },
+      "rows": [
+        {
+          "id": "project",
+          "name": "Proyecto",
+          "bestFor": "Un problema definido con un resultado claro",
+          "deliverables": "Desarrollo acotado, documentación, entrega",
+          "timeline": "[N semanas]",
+          "from": "[$ desde]"
+        },
+        {
+          "id": "retainer",
+          "name": "Iguala mensual",
+          "bestFor": "Mejora continua e ingeniería bajo demanda",
+          "deliverables": "Capacidad mensual reservada, backlog priorizado",
+          "timeline": "Mensual, [mínimo de N meses]",
+          "from": "[$ / mes]"
+        },
+        {
+          "id": "advisory",
+          "name": "Asesoría",
+          "bestFor": "Líderes que necesitan un interlocutor técnico senior",
+          "deliverables": "Sesiones de estrategia, revisiones de arquitectura y proveedores",
+          "timeline": "Sesiones recurrentes",
+          "from": "[$ / sesión]"
+        },
+        {
+          "id": "discovery",
+          "name": "Sprint de descubrimiento",
+          "bestFor": "Alcance poco claro que necesita un plan antes de comprometer presupuesto",
+          "deliverables": "Hallazgos, hoja de ruta, estimación, prototipo",
+          "timeline": "[N semanas]",
+          "from": "[$ desde]"
+        }
+      ]
+    },
+    "fit": {
+      "bestTitle": "Buen encaje",
+      "bestStatus": "COINCIDE",
+      "best": [
+        "Un problema de negocio definido que quieres resolver",
+        "Presupuesto comprometido",
+        "Autoridad de decisión en la conversación",
+        "Interés en una relación a largo plazo"
+      ],
+      "notTitle": "No es un encaje",
+      "notStatus": "NO COINCIDE",
+      "not": [
+        "Buscar solo el precio más bajo",
+        "Alcance indefinido y sin presupuesto",
+        "Sitios web solo con plantillas"
+      ]
+    }
+  }
+}

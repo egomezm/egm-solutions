@@ -24,9 +24,9 @@ describe('App', () => {
     expect(screen.getByTestId('app-version')).toHaveTextContent(__APP_VERSION__);
   });
 
-  it('routes to a case study detail page', () => {
+  it('routes to a case study detail page', async () => {
     renderAt('/portfolio/logistics');
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/Logistics/);
+    expect(await screen.findByRole('heading', { level: 1, name: /Logistics/ })).toBeInTheDocument();
   });
 
   it('toggles theme and persists it', async () => {
@@ -46,9 +46,14 @@ describe('App', () => {
 
   it('expands a case study card', async () => {
     renderAt('/portfolio');
-    const [toggle] = screen.getAllByRole('button', { name: /expand details/i });
+    const [toggle] = await screen.findAllByRole('button', { name: /expand details/i });
     expect(toggle).toHaveAttribute('aria-expanded', 'false');
     await userEvent.click(toggle);
     expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  });
+
+  it('loads services content from egm-services.json', async () => {
+    renderAt('/services');
+    expect(await screen.findByText(/Business Analytics & Custom Dashboards/)).toBeInTheDocument();
   });
 });

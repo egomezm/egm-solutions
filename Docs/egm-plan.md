@@ -1,6 +1,6 @@
 # EGM Solutions website — plan
 
-Personal website for Eduardo Gomez / EGM Solutions. Current version: **0.1.0** (Major.Minor.Patch, shown in the footer, sourced from `package.json`).
+Personal website for Eduardo Gomez / EGM Solutions. Current version: **0.2.0** (Major.Minor.Patch, shown in the footer, sourced from `package.json`).
 
 ## Goals
 

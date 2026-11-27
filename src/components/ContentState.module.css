@@ -1,0 +1,8 @@
+.state {
+  margin: 0;
+  padding: var(--space-6) 0;
+  color: var(--c-muted);
+}
+.state[data-status='error'] {
+  color: var(--c-error);
+}
