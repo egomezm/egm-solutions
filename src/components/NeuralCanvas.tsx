@@ -63,6 +63,7 @@ export function NeuralCanvas({ label, className }: NeuralCanvasProps) {
     let running = false;
     let visible = true;
     let last = performance.now();
+    let lastFrame = last;
 
     const build = () => {
       const rect = canvas.getBoundingClientRect();
@@ -174,8 +175,9 @@ export function NeuralCanvas({ label, className }: NeuralCanvasProps) {
     };
 
     const step = (now: number) => {
-      const dt = Math.min(48, now - last) / 16.7;
+      const dt = Math.max(0, Math.min(48, now - last)) / 16.7;
       last = now;
+      lastFrame = now;
       nodes.forEach((n) => {
         n.x += n.vx * dt;
         n.y += n.vy * dt;
@@ -194,14 +196,23 @@ export function NeuralCanvas({ label, className }: NeuralCanvasProps) {
         n.y = Math.min(h, Math.max(0, n.y));
       });
       for (let i = 0; i < pulses.length; i++) pulses[i] = (pulses[i] + 0.0035 * dt) % 1;
-      draw(true);
-      raf = requestAnimationFrame(step);
+      try {
+        draw(true);
+      } catch {
+        // A bad frame must never end the loop.
+      }
+      if (running) raf = requestAnimationFrame(step);
     };
 
     const start = () => {
-      if (running || reduced || !visible || document.hidden) return;
+      if (reduced || !visible || document.hidden) return;
+      if (running) {
+        // Already running: only restart when the loop has stalled.
+        if (performance.now() - lastFrame < 500) return;
+        cancelAnimationFrame(raf);
+      }
       running = true;
-      last = performance.now();
+      last = lastFrame = performance.now();
       raf = requestAnimationFrame(step);
     };
     const stop = () => {
@@ -222,6 +233,10 @@ export function NeuralCanvas({ label, className }: NeuralCanvasProps) {
       if (!running) draw(false);
     };
     const onVis = () => (document.hidden ? stop() : start());
+    const onWake = () => start();
+    const watchdog = window.setInterval(() => {
+      if (!document.hidden && visible && !reduced) start();
+    }, 1500);
     const onResize = () => {
       build();
       draw(false);
@@ -242,9 +257,14 @@ export function NeuralCanvas({ label, className }: NeuralCanvasProps) {
     window.addEventListener('pointermove', onMove, { passive: true });
     window.addEventListener('scroll', onScroll, { passive: true });
     document.addEventListener('visibilitychange', onVis);
+    window.addEventListener('focus', onWake);
+    window.addEventListener('pageshow', onWake);
 
     return () => {
       stop();
+      window.clearInterval(watchdog);
+      window.removeEventListener('focus', onWake);
+      window.removeEventListener('pageshow', onWake);
       io.disconnect();
       ro.disconnect();
       window.removeEventListener('pointermove', onMove);
